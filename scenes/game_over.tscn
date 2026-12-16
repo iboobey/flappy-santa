@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://8s42gtneqlsu"]
+
+[ext_resource type="Script" uid="uid://bava3e1jsb7sq" path="res://game_over.gd" id="1_wqhvx"]
+[ext_resource type="Texture2D" uid="uid://dmkfrta0gpg2u" path="res://graphics/restart.png" id="2_tbwuq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rx551"]
+texture = ExtResource("2_tbwuq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x321a"]
+texture = ExtResource("2_tbwuq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ibvtj"]
+texture = ExtResource("2_tbwuq")
+
+[node name="GameOver" type="CanvasLayer" unique_id=1537416791]
+script = ExtResource("1_wqhvx")
+
+[node name="RestartButton" type="Button" parent="." unique_id=396582269]
+offset_left = 342.0
+offset_top = 350.0
+offset_right = 502.0
+offset_bottom = 413.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_rx551")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x321a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ibvtj")
+
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

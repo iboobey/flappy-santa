@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://elsvk6bab1up"]
 
-[ext_resource type="Script" uid="uid://bhqm63mjy6jdi" path="res://scenes/santa.gd" id="1_q7ilk"]
+[ext_resource type="Script" uid="uid://bhqm63mjy6jdi" path="res://scripts/santa.gd" id="1_q7ilk"]
 [ext_resource type="Texture2D" uid="uid://cfipd30vcygad" path="res://graphics/bird1.png" id="2_w1esl"]
 [ext_resource type="Texture2D" uid="uid://bo37eu2bsucsv" path="res://graphics/bird2.png" id="3_wftxb"]
 [ext_resource type="Texture2D" uid="uid://cih31jkpujuts" path="res://graphics/bird3.png" id="4_dqmx2"]
@@ -23,17 +23,21 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2iawj"]
-radius = 17.0
-height = 48.0
+radius = 25.0
+height = 124.0
 
 [node name="Santa" type="CharacterBody2D" unique_id=789599892]
+z_index = 2028
 script = ExtResource("1_q7ilk")
 
 [node name="SantaAnimation" type="AnimatedSprite2D" parent="." unique_id=519164859]
 unique_name_in_owner = true
+texture_filter = 1
+scale = Vector2(2.1443858, 2.1443858)
 sprite_frames = SubResource("SpriteFrames_16ovo")
 animation = &"flying"
 
 [node name="SantaCollision" type="CollisionShape2D" parent="." unique_id=401373891]
+position = Vector2(3, -6)
 rotation = -1.5707964
 shape = SubResource("CapsuleShape2D_2iawj")
